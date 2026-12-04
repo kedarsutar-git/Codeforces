@@ -6,15 +6,43 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 1 |
+| 2 | 5 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [data structures](#data-structures) (1)
+- [greedy](#greedy) (1)
+- [math](#math) (1)
+- [sortings](#sortings) (1)
 - [strings](#strings) (1)
 
 ---
+
+### data structures
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2021A | [Meaning Mean](https://codeforces.com/contest/2021/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/2021/A%20-%20Meaning%20Mean/solution.py) |
+
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2021A | [Meaning Mean](https://codeforces.com/contest/2021/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/2021/A%20-%20Meaning%20Mean/solution.py) |
+
+### math
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2021A | [Meaning Mean](https://codeforces.com/contest/2021/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/2021/A%20-%20Meaning%20Mean/solution.py) |
+
+### sortings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2021A | [Meaning Mean](https://codeforces.com/contest/2021/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/2021/A%20-%20Meaning%20Mean/solution.py) |
 
 ### strings
 
