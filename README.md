@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 9 | 7 |
+| 10 | 7 |
 
 ---
 
@@ -14,11 +14,11 @@
 
 - [brute force](#brute-force) (2)
 - [data structures](#data-structures) (1)
-- [greedy](#greedy) (3)
-- [implementation](#implementation) (4)
+- [greedy](#greedy) (4)
+- [implementation](#implementation) (5)
 - [math](#math) (3)
-- [sortings](#sortings) (1)
-- [strings](#strings) (3)
+- [sortings](#sortings) (2)
+- [strings](#strings) (4)
 
 ---
 
@@ -41,6 +41,7 @@
 |---|---------|------------|----------|
 | 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/50/A%20-%20Domino%20piling/solution.py) |
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/231/A%20-%20Team/solution.py) |
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.py) |
 | 2021A | [Meaning Mean](https://codeforces.com/contest/2021/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/2021/A%20-%20Meaning%20Mean/solution.py) |
 
 ### implementation
@@ -51,6 +52,7 @@
 | 263A | [Beautiful Matrix](https://codeforces.com/contest/263/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/263/A%20-%20Beautiful%20Matrix/solution.py) |
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.py) |
 | 282A | [Bit++](https://codeforces.com/contest/282/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/282/A%20-%20Bit%2B%2B/solution.py) |
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.py) |
 
 ### math
 
@@ -64,6 +66,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.py) |
 | 2021A | [Meaning Mean](https://codeforces.com/contest/2021/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/2021/A%20-%20Meaning%20Mean/solution.py) |
 
 ### strings
@@ -73,6 +76,7 @@
 | 71A | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/71/A%20-%20Way%20Too%20Long%20Words/solution.py) |
 | 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.py) |
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.py) |
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Python 3](https://github.com/kedarsutar-git/Codeforces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.py) |
 
 ---
 
